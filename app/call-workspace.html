@@ -1,0 +1,25 @@
+<!doctype html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Không gian cuộc gọi - MoCall</title><link rel="preload" href="fonts/MoMoTrustDisplay.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="fonts/MoMoTrustSans-Regular.otf" as="font" type="font/otf" crossorigin><link rel="stylesheet" href="styles.css"></head>
+<body data-page="call-workspace.html"><div class="app-shell"><aside class="sidebar"><a class="brand" href="dashboard.html?tab=operation">MoCall</a><nav></nav></aside><main class="main">
+<div class="topbar"><div class="topbar-left"><a href="respondents.html" class="btn btn-secondary">&#8592; Quay lại</a><div><div class="page-title">Không gian cuộc gọi</div><div class="page-note">Mô phỏng desk phone bằng Agent ID (ẩn số điện thoại).</div></div></div><div id="recIndicator" class="rec-indicator" hidden><span class="rec-dot"></span>REC</div></div>
+<div id="workspaceWrap">
+<div class="grid cards-2"><div class="card"><h3>Hồ sơ người tham gia</h3><div id="profileCard" class="small"></div></div><div class="card"><h3>Kết nối desk phone</h3><div id="phoneCard" class="small"></div></div></div>
+<div class="card" style="margin-top:12px"><h3>Tiến trình cuộc gọi</h3><ul id="timeline" class="timeline"></ul></div>
+<div id="consentCard" class="card" style="margin-top:12px" hidden>
+  <h3>Yêu cầu xin phép ghi âm</h3>
+  <div id="consentBody">
+    <p class="small">Vui lòng đọc kịch bản sau cho người tham gia và ghi nhận phản hồi của họ:</p>
+    <blockquote class="consent-script">"Xin chào anh/chị, cuộc gọi này có thể được ghi âm cho mục đích nghiên cứu và đảm bảo chất lượng. Anh/chị có đồng ý cho phép ghi âm cuộc trò chuyện này không ạ?"</blockquote>
+    <div class="actions" style="margin-top:8px">
+      <button id="consentAcceptBtn" class="btn btn-success">Người tham gia đồng ý</button>
+      <button id="consentDeclineBtn" class="btn btn-danger">Người tham gia từ chối</button>
+    </div>
+  </div>
+</div>
+<div id="manualNotesCard" class="card" style="margin-top:12px" hidden>
+  <h3>Ghi chú thủ công <span class="muted small">(Ghi âm TẮT - người tham gia từ chối)</span></h3>
+  <textarea id="manualNotes" class="field" rows="6" placeholder="Nhập ghi chú từ cuộc trò chuyện vào đây. Nội dung này sẽ được lưu thay cho transcript."></textarea>
+</div>
+<div class="actions" style="margin-top:12px"><button id="startCallBtn" class="btn btn-primary">Bắt đầu gọi</button><button id="endCallBtn" class="btn btn-secondary">Kết thúc cuộc gọi</button><button id="viewDetailBtn" style="display:none" class="btn btn-success">Xem chi tiết cuộc gọi</button></div>
+</div>
+<div id="endWithoutConsentModal" class="modal"><div class="modal-card"><h3>Chưa ghi nhận đồng ý</h3><p>Người tham gia chưa cho biết đồng ý ghi âm. Kết thúc cuộc gọi mà không ghi âm (xem như "Từ chối")?</p><div class="actions" style="margin-top:12px"><button class="btn btn-secondary" data-close="endWithoutConsentModal">Hủy</button><button id="confirmEndNoConsentBtn" class="btn btn-danger">Kết thúc với trạng thái Từ chối</button></div></div></div>
+</main></div><script src="script.js"></script></body></html>

@@ -1,0 +1,58 @@
+﻿<!doctype html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Bảng điều khiển - MoCall</title><link rel="preload" href="fonts/MoMoTrustDisplay.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="fonts/MoMoTrustSans-Regular.otf" as="font" type="font/otf" crossorigin><link rel="stylesheet" href="styles.css"></head>
+<body data-page="dashboard.html"><div class="app-shell"><aside class="sidebar"><a class="brand" href="dashboard.html?tab=operation">MoCall</a><nav></nav></aside><main class="main">
+<div class="topbar"><div><div class="page-title">Bảng điều khiển</div><div class="page-note">Tổng quan tiến độ vận hành và theo dõi AI</div></div><button class="btn btn-secondary reset-demo">Đặt lại dữ liệu mẫu</button></div>
+
+<div id="dash-op" class="dash-panel open">
+  <div id="stats" class="grid cards-6"></div>
+  <div class="card" id="priority" style="margin-top:14px"></div>
+  <div class="grid cards-2" style="margin-top:14px">
+    <div class="card fancy-panel">
+      <div class="fancy-panel-title">Trọng tâm vận hành</div>
+      <div id="opsFocus" class="fancy-list"></div>
+    </div>
+    <div class="card fancy-panel">
+      <div class="fancy-panel-title">Sức khỏe pipeline</div>
+      <div id="pipelineHealth" class="fancy-list"></div>
+    </div>
+  </div>
+  <div class="grid cards-2" style="margin-top:14px">
+    <div class="card fancy-panel">
+      <div class="fancy-panel-title">Khoảng cách quota (Mục tiêu vs Đã duyệt)</div>
+      <div id="quotaChart" class="chart-stack"></div>
+    </div>
+    <div class="card fancy-panel">
+      <div class="fancy-panel-title">Tỷ trọng trạng thái review</div>
+      <div id="statusDonutLegend" class="fancy-list"></div>
+      <div id="statusBars" class="chart-stack"></div>
+    </div>
+  </div>
+  </div>
+
+<div id="dash-ai" class="dash-panel">
+  <div class="grid cards-3">
+    <div class="card fancy-panel">
+      <div class="fancy-panel-title">Rủi ro độ tin cậy</div>
+      <div id="confidenceBuckets" class="fancy-list"></div>
+    </div>
+    <div class="card fancy-panel">
+      <div class="fancy-panel-title">Chất lượng kiểm tra AI</div>
+      <div id="aiCheckBreakdown" class="fancy-list"></div>
+    </div>
+    <div class="card fancy-panel">
+      <div class="fancy-panel-title">Gợi ý hành động</div>
+      <div id="todaySnapshot" class="fancy-list"></div>
+    </div>
+  </div>
+  <div class="grid cards-2" style="margin-top:14px">
+    <div class="card fancy-panel">
+      <div class="fancy-panel-title">Tỷ lệ mismatch AI theo điều kiện</div>
+      <div id="aiMismatchChart" class="chart-stack"></div>
+    </div>
+    <div class="card fancy-panel">
+      <div class="fancy-panel-title">Phân bổ confidence theo trạng thái review</div>
+      <div id="confidenceByStatus" class="chart-stack"></div>
+    </div>
+  </div>
+</div>
+
+</main></div><script src="script.js"></script></body></html>

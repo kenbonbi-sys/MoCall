@@ -1,0 +1,20 @@
+<!doctype html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Chi tiết cuộc gọi - MoCall</title><link rel="preload" href="fonts/MoMoTrustDisplay.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="fonts/MoMoTrustSans-Regular.otf" as="font" type="font/otf" crossorigin><link rel="stylesheet" href="styles.css"></head>
+<body data-page="call-detail.html"><div class="app-shell"><aside class="sidebar"><a class="brand" href="dashboard.html?tab=operation">MoCall</a><nav></nav></aside><main class="main">
+<div class="topbar"><div class="topbar-left"><a href="call-records.html" class="btn btn-secondary">&#8592; Quay lại</a><div><div class="page-title">Chi tiết cuộc gọi</div><div class="page-note">Transcript chỉ để xem.</div></div></div></div>
+<div id="detailWrap">
+<div class="card" id="detailHeader"></div>
+<div id="declinedBanner" class="banner banner-muted" style="margin-top:12px" hidden>Người tham gia đã từ chối cho phép ghi âm. Không có audio hoặc transcript AI — phần review dựa trên ghi chú thủ công bên dưới.</div>
+<div class="grid cards-2" style="margin-top:12px"><div class="card"><h3>Tóm tắt hồ sơ</h3><div id="profileSummary" class="small"></div></div><div class="card"><h3 id="extractedFormTitle">Biểu mẫu dữ liệu trích xuất</h3>
+<label>Use Case Mentioned</label><input id="use_case_mentioned" class="field"><label>Available Time</label><input id="available_time" class="field"><label>Special Note</label><textarea id="special_note" class="field" rows="4"></textarea></div></div>
+<div class="grid cards-2" style="margin-top:12px">
+  <div class="card">
+    <div id="audioBlock" hidden><h3>Audio Player Mock</h3><audio controls style="width:100%"><source src="" type="audio/mpeg"></audio><p class="muted small">Audio được thu tự động từ nhà cung cấp cuộc gọi.</p></div>
+    <h3 id="transcriptTitle" style="margin-top:12px">Transcript</h3>
+    <div id="transcript" class="transcript"></div>
+  </div>
+  <div class="card"><h3>Cảnh báo</h3><div id="warnings"></div></div>
+</div>
+<div class="actions" style="margin-top:12px"><button id="saveCallChangesBtn" class="btn btn-secondary">Lưu thay đổi</button><button id="flagCallBtn" class="btn btn-danger">Gắn cờ</button><button id="approveCallBtn" class="btn btn-success">Duyệt & Đồng bộ tự động</button></div>
+</div>
+<div id="flagModal" class="modal"><div class="modal-card"><h3>Lý do gắn cờ</h3><select id="flagReason" class="field"><option>Chất lượng audio kém</option><option>Câu trả lời không rõ</option><option>Sai đối tượng</option><option>Khác</option></select><div class="actions" style="margin-top:12px"><button class="btn btn-secondary" data-close="flagModal">Hủy</button><button id="confirmFlagBtn" class="btn btn-danger">Gắn cờ</button></div></div></div>
+</main></div><script src="script.js"></script></body></html>

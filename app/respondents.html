@@ -1,0 +1,29 @@
+﻿<!doctype html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Danh sách người tham gia - MoCall</title><link rel="preload" href="fonts/MoMoTrustDisplay.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="fonts/MoMoTrustSans-Regular.otf" as="font" type="font/otf" crossorigin><link rel="stylesheet" href="styles.css"></head>
+<body data-page="respondents.html"><div class="app-shell"><aside class="sidebar"><a class="brand" href="dashboard.html?tab=operation">MoCall</a><nav></nav></aside><main class="main">
+<div class="topbar"><div class="topbar-left"><a href="campaign.html" class="btn btn-secondary">&#8592; Quay lại</a><div><div class="page-title">Danh sách người tham gia</div><div class="page-note">Dùng Agent ID để thực hiện gọi desk phone.</div></div></div></div>
+<div class="actions" style="margin-bottom:8px"><button id="startScreeningInlineBtn" class="btn btn-primary">⬆ Thêm người tham gia</button><button id="exportXlsxBtn" class="btn btn-success">⤓ Xuất XLSX</button></div>
+<div class="grid cards-2" style="margin-bottom:12px">
+  <div class="card fancy-panel">
+    <div class="fancy-panel-title">KPI chiến dịch</div>
+    <div id="respondentKpiCards" class="fancy-list"></div>
+  </div>
+  <div class="card fancy-panel">
+    <div class="fancy-panel-title">Tiến độ chấp nhận</div>
+    <div id="respondentKpiChart" class="chart-stack"></div>
+  </div>
+</div>
+<div id="respondentWrap" class="table-wrap"><table><thead><tr><th><div class="th-wrap">Agent ID<button class="th-filter-btn" data-table="respondents" data-col="agent">▾</button><div class="th-filter-menu" id="menu-respondents-agent"></div></div></th><th><div class="th-wrap">Họ và tên<button class="th-filter-btn" data-table="respondents" data-col="name">▾</button><div class="th-filter-menu" id="menu-respondents-name"></div></div></th><th><div class="th-wrap">Tuổi<button class="th-filter-btn" data-table="respondents" data-col="age">▾</button><div class="th-filter-menu" id="menu-respondents-age"></div></div></th><th><div class="th-wrap">Thành phố<button class="th-filter-btn" data-table="respondents" data-col="city">▾</button><div class="th-filter-menu" id="menu-respondents-city"></div></div></th><th><div class="th-wrap">Giới tính<button class="th-filter-btn" data-table="respondents" data-col="gender">▾</button><div class="th-filter-menu" id="menu-respondents-gender"></div></div></th><th><div class="th-wrap">Trạng thái phỏng vấn<button class="th-filter-btn" data-table="respondents" data-col="interview">▾</button><div class="th-filter-menu" id="menu-respondents-interview"></div></div></th><th><div class="th-wrap">Trạng thái duyệt<button class="th-filter-btn" data-table="respondents" data-col="review">▾</button><div class="th-filter-menu" id="menu-respondents-review"></div></div></th><th>Thao tác</th></tr></thead><tbody id="respondentBody"></tbody></table></div>
+<div id="screeningInlineModal" class="modal">
+  <div class="modal-card">
+    <h3>Tải tệp Screening</h3>
+    <p class="muted small">Định dạng tệp: một cột duy nhất tên <code>agent_id</code>.</p>
+    <br>
+    <input id="inlineAgentFile" class="field" type="file">
+    <div class="actions" style="margin-top:12px">
+      <button class="btn btn-secondary" data-close="screeningInlineModal">Đóng</button>
+      <button id="runInlineScreeningBtn" class="btn btn-primary">Chạy Screening</button>
+    </div>
+    <ul id="inlineProcessingSteps" class="timeline" style="margin-top:12px"></ul>
+  </div>
+</div>
+</main></div><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script><script src="script.js"></script></body></html>

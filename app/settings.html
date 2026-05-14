@@ -1,0 +1,20 @@
+﻿<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Settings - MoCall</title><link rel="preload" href="fonts/MoMoTrustDisplay.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="fonts/MoMoTrustSans-Regular.otf" as="font" type="font/otf" crossorigin><link rel="stylesheet" href="styles.css"></head>
+<body data-page="settings.html"><div class="app-shell"><aside class="sidebar"><a class="brand" href="dashboard.html">MoCall</a><nav></nav></aside><main class="main">
+<div class="topbar"><div class="topbar-left"><a href="dashboard.html" class="btn btn-secondary">&#8592; Back</a><div><div class="page-title">Automation Settings</div><div class="page-note">Current system configuration</div></div></div><div class="actions"><button id="resetBtn" class="btn btn-danger">Reset Demo Data</button></div></div>
+<div class="grid cards-2">
+<div class="card"><h3>Screening</h3><p>Input format: Agent ID only</p><p>Simulation mode: ON</p><p>Output fields: họ và tên, age, city_name, gender, conditions</p></div>
+<div class="card"><h3>Call Integration</h3><p>Call mode: Desk Phone Integration</p><p>Call identifier: Agent ID</p><p>Phone number visibility: Hidden</p><p>Recording source: Call Provider</p><p>Recording collection: Auto via n8n</p></div>
+<div class="card"><h3>AI Rules</h3><p>Language: English</p><p>Transcript editable: OFF</p><p>Auto-flag below confidence: 70%</p><p>Warning threshold: 85%</p><p>Validate Conditions from transcript: ON</p></div>
+<div class="card"><h3>Google Sheet</h3><p>Auto sync after approval: ON</p><p>Worksheet name: Respondent Recruitment</p><p>Sync fields: Agent ID, Họ và tên, Age, Thành phố, Gender, Conditions, Use Case Mentioned, Available Time, Consent Status, Review Status, Sync Status</p></div>
+<div class="card"><h3>Notification</h3><p>Notify when new call is pending review</p><p>Notify when record is auto-flagged</p><p>Notify when quota reaches target</p><p>Notify when sync fails</p></div>
+<div class="card"><h3>Consent Script</h3><p>"This call will be recorded to verify interview registration details and improve operational quality. Do you agree to continue with a recorded call?"</p></div>
+</div>
+<div class="card" style="margin-top:12px"><h3>Extraction Template</h3>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Source</th><th>Editable</th></tr></thead><tbody>
+<tr><td>Agent ID</td><td>Screening</td><td>No</td></tr><tr><td>Họ và tên</td><td>Screening</td><td>No</td></tr><tr><td>Age</td><td>Screening</td><td>No</td></tr><tr><td>Thành phố</td><td>Screening</td><td>No</td></tr><tr><td>Gender</td><td>Screening</td><td>No</td></tr><tr><td>Conditions</td><td>Screening</td><td>No</td></tr><tr><td>AI Condition Check</td><td>AI</td><td>No</td></tr><tr><td>Use Case Mentioned</td><td>Transcript</td><td>Yes</td></tr><tr><td>Available Time</td><td>Transcript</td><td>Yes</td></tr><tr><td>Consent Status</td><td>Transcript</td><td>Optional</td></tr><tr><td>Special Note</td><td>Transcript</td><td>Yes</td></tr><tr><td>Confidence Score</td><td>AI</td><td>No</td></tr>
+</tbody></table></div>
+</div>
+</main></div><script src="script.js"></script></body></html>
+
+
+

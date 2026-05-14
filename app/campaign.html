@@ -1,0 +1,42 @@
+﻿<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Campaign - MoCall</title><link rel="preload" href="fonts/MoMoTrustDisplay.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="fonts/MoMoTrustSans-Regular.otf" as="font" type="font/otf" crossorigin><link rel="stylesheet" href="styles.css"></head>
+<body data-page="campaign.html"><div class="app-shell"><aside class="sidebar"><a class="brand" href="dashboard.html">MoCall</a><nav></nav></aside><main class="main">
+<div class="topbar"><div><div class="page-title">Campaign</div><div class="page-note">Mỗi Condition là một dự án riêng biệt. Click từng dự án để xem respondent tương ứng.</div></div><button id="addCampaignBtn" class="icon-btn" title="Add Campaign">+</button></div>
+<div id="userCampaignsSection" hidden style="margin-bottom:18px">
+  <h3 style="margin:8px 0 10px">Chiến dịch của bạn</h3>
+  <div id="userCampaignsGrid" class="grid cards-3"></div>
+</div>
+<div id="campaignCards" class="grid cards-3"></div>
+<div id="addCampaignModal" class="modal">
+  <div class="modal-card">
+    <h3>Add Campaign</h3>
+    <div class="filters" style="grid-template-columns:1fr;margin-top:10px">
+      <div>
+        <label class="filter-label" for="campaignNameInput">Tên chiến dịch</label>
+        <input id="campaignNameInput" class="field" placeholder="VD: Chiến dịch chuyển tiền tháng 6">
+      </div>
+      <div>
+        <label class="filter-label" for="campaignDescriptionInput">Mô tả chiến dịch</label>
+        <textarea id="campaignDescriptionInput" class="field" rows="3" placeholder="Mục tiêu, đối tượng, ghi chú vận hành..."></textarea>
+      </div>
+      <div>
+        <label class="filter-label" for="campaignTargetInput">Mục tiêu số lượng (target)</label>
+        <input id="campaignTargetInput" class="field" type="number" min="1" placeholder="VD: 20">
+      </div>
+      <div class="grid cards-2" style="gap:8px">
+        <div>
+          <label class="filter-label" for="campaignStartInput">Khoảng thời gian — Bắt đầu</label>
+          <input id="campaignStartInput" class="field" type="datetime-local">
+        </div>
+        <div>
+          <label class="filter-label" for="campaignEndInput">Khoảng thời gian — Kết thúc</label>
+          <input id="campaignEndInput" class="field" type="datetime-local">
+        </div>
+      </div>
+    </div>
+    <div class="actions" style="margin-top:12px;justify-content:flex-end">
+      <button class="btn btn-secondary" data-close="addCampaignModal">Cancel</button>
+      <button id="saveCampaignBtn" class="btn btn-primary">Save Campaign</button>
+    </div>
+  </div>
+</div>
+</main></div><script src="script.js"></script></body></html>

@@ -1,0 +1,178 @@
+/* ── MoMo Font Family (self-hosted) ── */
+@font-face {
+  font-family: 'MoMo Trust Display';
+  src: url('../fonts/MoMoTrustDisplay.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'MoMo Trust Sans';
+  src: url('../fonts/MoMoTrustSans-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'MoMo Trust Sans';
+  src: url('../fonts/MoMoTrustSans-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'MoMo Trust Sans';
+  src: url('../fonts/MoMoTrustSans-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'MoMo Signature';
+  src: url('../fonts/MoMoSignature.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap');
+
+/* ── Design Tokens (MoMo brand — PANTONE 234 C) ── */
+:root {
+  /* Brand Primary */
+  --accent:        #a50064;
+  --accent-hover:  #8a0054;
+  --accent-light:  #f95396;
+  --accent-subtle: #ffeff4;
+  --accent-ring:    rgba(165,0,100,.18);
+  --accent-ring-sm: rgba(165,0,100,.12);
+
+  /* Pink scale */
+  --pink-50:  #ffeff4;
+  --pink-100: #fec8dc;
+  --pink-200: #ff9dbe;
+  --pink-400: #f95396;
+  --pink-600: #a50064;
+
+  /* Status / semantic */
+  --green:  #5ea12a;
+  --red:    #e5303f;
+  --amber:  #f6c315;
+  --purple: #7759d2;
+  --teal:   #19ac9a;
+  --blue:   #1c66bb;
+
+  /* Backgrounds */
+  --bg-app:    #fdfafc;
+  --bg-card:   #ffffff;
+  --bg-inset:  #f1f5f9;
+  --bg-hover:  #f8fafc;
+  --bg-header: rgba(255,255,255,.88);
+
+  /* Borders */
+  --border:       #e2e8f0;
+  --border-light: #f1f5f9;
+
+  /* Text */
+  --text-primary:   #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary:  #94a3b8;
+
+  /* Shadows */
+  --shadow-sm:   0 1px 2px rgba(15,23,42,.04);
+  --shadow-md:   0 2px 8px rgba(15,23,42,.05);
+  --shadow-lg:   0 8px 24px rgba(15,23,42,.08);
+  --shadow-xl:   0 16px 40px rgba(15,23,42,.10);
+  --shadow-card: 0 1px 2px rgba(15,23,42,.04);
+  --shadow-glow: 0 0 0 3px var(--accent-ring);
+  --shadow-neo:       0 1px 2px rgba(15,23,42,.04);
+  --shadow-neo-hover: 0 6px 20px rgba(15,23,42,.08);
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius:    10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Motion */
+  --ease-out:    cubic-bezier(.16,1,.3,1);
+  --ease-spring: cubic-bezier(.34,1.56,.64,1);
+  --ease-in-out: ease-in-out;
+  --ease-linear: linear;
+  --dur-faster: .1s;
+  --dur-fast:   .15s;
+  --dur-normal: .25s;
+  --dur-medium: .3s;
+  --dur-slow:   .4s;
+  --dur-xl:     .6s;
+
+  /* shadcn-compatible semantic aliases */
+  --background:             var(--bg-app);
+  --foreground:             var(--text-primary);
+  --card:                   var(--bg-card);
+  --card-foreground:        var(--text-primary);
+  --popover:                var(--bg-card);
+  --popover-foreground:     var(--text-primary);
+  --primary:                var(--accent);
+  --primary-foreground:     #ffffff;
+  --secondary:              var(--bg-inset);
+  --secondary-foreground:   var(--text-secondary);
+  --muted:                  var(--bg-inset);
+  --muted-foreground:       var(--text-tertiary);
+  --destructive:            var(--red);
+  --destructive-foreground: #ffffff;
+  --input:                  var(--bg-card);
+  --input-border:           var(--border);
+  --ring:                   var(--accent-ring);
+
+  /* Typography scale */
+  --text-xs:   11px;
+  --text-sm:   12px;
+  --text-base: 13px;
+  --text-md:   14px;
+  --text-lg:   15px;
+  --text-xl:   18px;
+  --text-2xl:  22px;
+  --text-3xl:  28px;
+  --text-hero: 52px;
+
+  /* Spacing (4px unit) */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Status soft surfaces */
+  --success-bg:   #f0fdf4;
+  --success-text: #166534;
+  --error-bg:     #fff0f0;
+  --error-text:   #991b1b;
+  --warning-bg:   #fffbea;
+  --warning-text: #854d0e;
+  --info-bg:      #eff6ff;
+  --info-text:    #1e40af;
+
+  /* Z-index */
+  --z-base:    1;
+  --z-content: 10;
+  --z-nav:     50;
+  --z-modal:   200;
+  --z-toast:   300;
+  --z-system:  9999;
+
+  /* Nav height */
+  --nav-h: 58px;
+
+  /* Font family stacks */
+  --font-sans: 'MoMo Trust Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'MoMo Trust Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-signature: 'MoMo Signature', cursive;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
